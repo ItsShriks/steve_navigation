@@ -59,7 +59,7 @@ def generate_launch_description():
         launch_arguments={
             "arm_type": LaunchConfiguration("arm_type"),
             "enable_camera": LaunchConfiguration("enable_camera"),
-            "enable_pan_tilt": "true",  # Always enable pan-tilt for navigation
+            "enable_pan_tilt": "false",  # the tower was taken off the robot (2026-12-16)
             # Note: enable_joystick is handled internally by hardware_bringup.launch.py
             # It always launches teleop via neo_teleop2
         }.items(),
